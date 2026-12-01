@@ -63,10 +63,10 @@
     "@opentelemetry/semantic-conventions": "^1.45.0"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^5.1.0",
+    "@vitest/coverage-v8": "^5.1.2",
     "happy-dom": "^21.0.4",
     "tsup": "^9.0.0",
     "typescript": "^5.7.0",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }

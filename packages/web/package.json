@@ -75,11 +75,11 @@
   "devDependencies": {
     "@opentelemetry/sdk-trace-web": "^2.12.1",
     "@size-limit/file": "^14.3.0",
-    "@vitest/coverage-v8": "^5.1.0",
+    "@vitest/coverage-v8": "^5.1.2",
     "happy-dom": "^21.0.4",
     "size-limit": "^14.3.0",
     "tsup": "^9.0.0",
     "typescript": "^5.7.0",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
